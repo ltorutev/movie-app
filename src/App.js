@@ -5,6 +5,8 @@ import {
     Switch,
     Route
 } from 'react-router-dom';
+import MenuTop from './components/Menu'
+
 // Pages
 import Home from './pages/home'
 import NewMovies from './pages/new-movies'
@@ -19,7 +21,7 @@ function App() {
     <Layout>
             <BrowserRouter>
                 <Header>
-                    Header...
+                    <MenuTop/>
                 </Header>
                 <Content>
                     <Switch>
